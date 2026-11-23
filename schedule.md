@@ -332,8 +332,8 @@ Encoding/Decoding</a></li>
     </td> 
     <td>
         <!---<a href="Lectures/intro_to_security.md#in-class-exercise">In-Class Exercise</a>--->
-        Assignment #10 Assigned
-        <!---IEC62304 Assignment (see Canvas)--->
+        <!---Assignment #10 Assigned--->
+        IEC62304 Assignment (see Canvas)
     </td>
 </tr>
 
